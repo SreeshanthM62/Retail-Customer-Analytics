@@ -57,7 +57,7 @@ Retail-Customer-Analytics/
 ├── Customer_Shopping_Behavior_Analysis.ipynb
 ├── Customer_Behavior_SQL_Script.sql
 ├── dataset_of_customer_shopping_behavior.csv
-├── Retail_Customer_Analytics.pbix
+├── customer_behavior_dashboard.pbix
 ├── dashboard.png
 ├── README.md
 └── requirements.txt
